@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "case_id": "replace-with-private-slug",
+  "purpose": "family",
+  "roll": {
+    "country": "India",
+    "authority": "",
+    "year": 2002,
+    "state": "",
+    "district": "",
+    "assembly_constituency": {
+      "name": "",
+      "code": ""
+    },
+    "languages": [
+      "eng"
+    ],
+    "official_parent_page": ""
+  },
+  "scope": {
+    "part_numbers": [],
+    "polling_station_names": [],
+    "localities": [],
+    "house_numbers": [],
+    "source_url_template": "",
+    "source_urls": [],
+    "manifest_path": "",
+    "local_pdf_paths": []
+  },
+  "targets": [
+    {
+      "id": "target-1",
+      "kind": "search_target",
+      "names": {
+        "primary": "",
+        "latin_aliases": [],
+        "source_script_aliases": []
+      },
+      "birth_year": null,
+      "age_at_roll": null,
+      "age_tolerance": 5,
+      "sex": "",
+      "identifiers": {
+        "epic": "",
+        "serial": ""
+      },
+      "relatives": [],
+      "address_clues": []
+    }
+  ],
+  "output": {
+    "private_html": true,
+    "redacted_share_copy": false,
+    "include_selected_source_crops": true,
+    "include_source_pdfs": false
+  },
+  "retention": {
+    "delete_downloads_after_verified_export": true,
+    "delete_index_after_verified_export": true,
+    "preserve_user_supplied_originals": true,
+    "expiry_hours": 24
+  }
+}

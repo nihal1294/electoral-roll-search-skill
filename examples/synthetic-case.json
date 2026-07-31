@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "case_id": "synthetic-example",
+  "purpose": "family",
+  "roll": {
+    "country": "Exampleland",
+    "authority": "Synthetic Election Archive",
+    "year": 2002,
+    "state": "Sample State",
+    "district": "Demo District",
+    "assembly_constituency": {
+      "name": "Example Constituency",
+      "code": "AC-TEST"
+    },
+    "languages": [
+      "eng",
+      "qaa"
+    ],
+    "official_parent_page": "https://example.invalid/historical-rolls"
+  },
+  "scope": {
+    "part_numbers": [
+      "0001"
+    ],
+    "polling_station_names": [],
+    "localities": [
+      "Sample Locality"
+    ],
+    "house_numbers": [],
+    "source_url_template": "https://example.invalid/historical-rolls/{part}.pdf",
+    "source_urls": [],
+    "manifest_path": "",
+    "local_pdf_paths": []
+  },
+  "targets": [
+    {
+      "id": "target-alpha",
+      "kind": "search_target",
+      "names": {
+        "primary": "TEST PERSON ALPHA",
+        "latin_aliases": [
+          "ALPHA TESTPERSON"
+        ],
+        "source_script_aliases": [
+          "SOURCE SCRIPT ALPHA"
+        ]
+      },
+      "birth_year": 1960,
+      "age_at_roll": null,
+      "age_tolerance": 5,
+      "sex": "",
+      "identifiers": {
+        "epic": "",
+        "serial": ""
+      },
+      "relatives": [
+        {
+          "relationship": "parent",
+          "person_id": "clue-beta",
+          "provenance": "user_supplied"
+        }
+      ],
+      "address_clues": []
+    },
+    {
+      "id": "clue-beta",
+      "kind": "clue_only_person",
+      "names": {
+        "primary": "TEST PERSON BETA",
+        "latin_aliases": [],
+        "source_script_aliases": []
+      },
+      "birth_year": null,
+      "age_at_roll": null,
+      "age_tolerance": 5,
+      "sex": "",
+      "identifiers": {
+        "epic": "",
+        "serial": ""
+      },
+      "relatives": [],
+      "address_clues": []
+    }
+  ],
+  "output": {
+    "private_html": true,
+    "redacted_share_copy": true,
+    "include_selected_source_crops": true,
+    "include_source_pdfs": false
+  },
+  "retention": {
+    "delete_downloads_after_verified_export": true,
+    "delete_index_after_verified_export": true,
+    "preserve_user_supplied_originals": true,
+    "expiry_hours": 24
+  }
+}

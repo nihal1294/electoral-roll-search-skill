@@ -1,0 +1,4 @@
+interface:
+  display_name: "Historical Electoral Roll Search"
+  short_description: "Find family records in scanned voter rolls"
+  default_prompt: "Use $search-historical-electoral-rolls to run a local, source-verifiable family search across a bounded set of official electoral-roll PDFs."
