@@ -1,0 +1,4 @@
+interface:
+  display_name: "Karnataka 2002 SIR Roll Search"
+  short_description: "Search local Karnataka 2002 SIR roll PDFs"
+  default_prompt: "Use $search-karnataka-2002-sir-rolls to search a bounded CEO Karnataka 2002 roll corpus with Kannada and English OCR and page-verifiable evidence."
