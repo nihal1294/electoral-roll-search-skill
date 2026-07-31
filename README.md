@@ -31,3 +31,7 @@ python3 skills/search-historical-electoral-rolls/scripts/prepare_case.py validat
 This repository contains no voter PDFs, OCR corpus, electoral identifiers, real search targets, source crops, or evidence exports. It is not a hosted people-search service and should not be used for bulk or unbounded discovery. Public demos must use wholly synthetic data.
 
 The skill is the reusable operating procedure, not a replacement for the underlying local OCR/search application. It is most useful when paired with a tested local pipeline or when Codex is building one for a new official source format.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
